@@ -4,6 +4,8 @@
  */
 package org.ralasafe.encrypt;
 
+import java.nio.charset.StandardCharsets;
+
 import org.apache.commons.codec.binary.Base64;
 
 /**
@@ -16,6 +18,6 @@ public class Base64Encrypt implements Encrypt {
 			return null;
 		}
 		
-		return new String( Base64.encodeBase64( rawTxt.getBytes() ) );
+		return new String( Base64.encodeBase64( rawTxt.getBytes(StandardCharsets.UTF_8) ) );
 	}
 }
